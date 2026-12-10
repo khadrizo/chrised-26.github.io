@@ -50,7 +50,7 @@ body {
 
 /* ---------- Headings and text ---------- */
 h1 {
-    font-family: 'Corinthia', 'Zapfino', cursive;
+    font-family: 'Zapfino', 'Corinthia', cursive;
     font-weight: 700;
     font-size: clamp(2.6rem, 13vw, 4.5rem);
     line-height: 1.1;
